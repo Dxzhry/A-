@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13 21:02:02",
+    "lastUpdated": "2026-12-13 13:17:10",
     "source": "ths_tencent_live",
     "note": "同花顺核心概念 + 腾讯/新浪/东财多源收盘数据"
   },
@@ -124,14 +124,14 @@
     },
     {
       "date": "12-11",
-      "turnover": 17228.0,
+      "turnover": 17248.0,
       "limitUp": 57,
       "limitDown": 6,
       "brokenRate": 20.8,
       "mainFlow": 0.0,
       "marginBalance": 22059.7,
       "maxBoard": 5,
-      "sentimentScore": 70
+      "sentimentScore": 71
     }
   ],
   "records": {
@@ -139,16 +139,16 @@
       "date": "2026-12-11",
       "weekday": "周五",
       "marketSummary": {
-        "totalTurnover": 17228.0,
+        "totalTurnover": 17248.0,
         "prevTurnover": 18940,
-        "turnoverDiff": -1712.0,
-        "turnoverDiffPct": -9.04,
-        "ma5Turnover": 17884.0,
-        "upCount": 2923,
-        "flatCount": 180,
-        "downCount": 2479,
-        "medianChange": 0.17,
-        "upPct": 52.4
+        "turnoverDiff": -1692.0,
+        "turnoverDiffPct": -8.93,
+        "ma5Turnover": 17888.0,
+        "upCount": 2837,
+        "flatCount": 163,
+        "downCount": 2220,
+        "medianChange": 0.0,
+        "upPct": 54.3
       },
       "indices": [
         {
@@ -239,10 +239,10 @@
             "detail": "1/2"
           }
         ],
-        "score": 70,
+        "score": 71,
         "stage": "偏强活跃期",
-        "stageDesc": "结构性赚钱效应良好，红盘率 52.4%，主线承接有力",
-        "bigLossCount": 50
+        "stageDesc": "结构性赚钱效应良好，红盘率 54.3%，主线承接有力",
+        "bigLossCount": 0
       },
       "ladder": [
         {
@@ -2693,208 +2693,8 @@
         "marginBalance": 22059.7,
         "marginNetBuy": 87.2,
         "marginRatio": 2.4,
-        "topInflowConcepts": [
-          {
-            "name": "绿色电力",
-            "netInflow": 21.6,
-            "changePct": 0.7,
-            "leader": "杭钢股份",
-            "inflowRatio": 2.5,
-            "ztCount": 4,
-            "signal": "涨停4家"
-          },
-          {
-            "name": "动力电池回收",
-            "netInflow": 20.4,
-            "changePct": 0.4,
-            "leader": "富奥股份",
-            "inflowRatio": 8.6,
-            "ztCount": 0,
-            "signal": "主力净流入"
-          },
-          {
-            "name": "钠离子电池",
-            "netInflow": 18.9,
-            "changePct": 0.5,
-            "leader": "*ST开元",
-            "inflowRatio": 5.8,
-            "ztCount": 0,
-            "signal": "主力净流入"
-          },
-          {
-            "name": "换电概念",
-            "netInflow": 17.8,
-            "changePct": 0.34,
-            "leader": "富奥股份",
-            "inflowRatio": 8.7,
-            "ztCount": 0,
-            "signal": "主力净流入"
-          },
-          {
-            "name": "特斯拉概念",
-            "netInflow": 17.7,
-            "changePct": 0.06,
-            "leader": "亚玛顿",
-            "inflowRatio": 3.0,
-            "ztCount": 1,
-            "signal": "涨停1家"
-          },
-          {
-            "name": "华为汽车",
-            "netInflow": 15.4,
-            "changePct": -0.02,
-            "leader": "富奥股份",
-            "inflowRatio": 4.6,
-            "ztCount": 0,
-            "signal": "低吸潜伏"
-          },
-          {
-            "name": "风电",
-            "netInflow": 14.9,
-            "changePct": 0.23,
-            "leader": "ST中路",
-            "inflowRatio": 1.9,
-            "ztCount": 1,
-            "signal": "涨停1家"
-          },
-          {
-            "name": "煤炭概念",
-            "netInflow": 14.8,
-            "changePct": 0.68,
-            "leader": "杭州热电",
-            "inflowRatio": 7.5,
-            "ztCount": 1,
-            "signal": "涨停1家"
-          },
-          {
-            "name": "小米汽车",
-            "netInflow": 14.2,
-            "changePct": 0.14,
-            "leader": "富奥股份",
-            "inflowRatio": 4.5,
-            "ztCount": 0,
-            "signal": "主力净流入"
-          },
-          {
-            "name": "长安汽车概念",
-            "netInflow": 13.9,
-            "changePct": 0.22,
-            "leader": "富奥股份",
-            "inflowRatio": 3.1,
-            "ztCount": 0,
-            "signal": "主力净流入"
-          },
-          {
-            "name": "空气能热泵",
-            "netInflow": 12.3,
-            "changePct": 1.33,
-            "leader": "长虹美菱",
-            "inflowRatio": 9.5,
-            "ztCount": 0,
-            "signal": "主力净流入"
-          },
-          {
-            "name": "宁德时代概念",
-            "netInflow": 10.7,
-            "changePct": -0.29,
-            "leader": "国光电器",
-            "inflowRatio": 1.7,
-            "ztCount": 1,
-            "signal": "涨停1家"
-          }
-        ],
-        "topOutflowConcepts": [
-          {
-            "name": "芯片概念",
-            "netInflow": -219.8,
-            "changePct": -1.39,
-            "leader": "艾为电子",
-            "inflowRatio": -4.6,
-            "ztCount": 4,
-            "signal": "资金流出"
-          },
-          {
-            "name": "人工智能",
-            "netInflow": -147.2,
-            "changePct": -0.23,
-            "leader": "康力源",
-            "inflowRatio": -5.4,
-            "ztCount": 6,
-            "signal": "资金流出"
-          },
-          {
-            "name": "东数西算(算力)",
-            "netInflow": -120.1,
-            "changePct": -1.15,
-            "leader": "杭钢股份",
-            "inflowRatio": -6.5,
-            "ztCount": 1,
-            "signal": "资金流出"
-          },
-          {
-            "name": "数据中心(AIDC)",
-            "netInflow": -117.8,
-            "changePct": -0.81,
-            "leader": "杭钢股份",
-            "inflowRatio": -4.2,
-            "ztCount": 2,
-            "signal": "资金流出"
-          },
-          {
-            "name": "华为概念",
-            "netInflow": -115.4,
-            "changePct": -0.74,
-            "leader": "每日互动",
-            "inflowRatio": -4.0,
-            "ztCount": 3,
-            "signal": "资金流出"
-          },
-          {
-            "name": "DeepSeek概念",
-            "netInflow": -114.0,
-            "changePct": -0.12,
-            "leader": "康力源",
-            "inflowRatio": -5.3,
-            "ztCount": 1,
-            "signal": "资金流出"
-          },
-          {
-            "name": "存储芯片",
-            "netInflow": -106.5,
-            "changePct": -2.49,
-            "leader": "航锦科技",
-            "inflowRatio": -5.6,
-            "ztCount": 1,
-            "signal": "资金流出"
-          },
-          {
-            "name": "物联网",
-            "netInflow": -104.3,
-            "changePct": -0.43,
-            "leader": "康力源",
-            "inflowRatio": -7.3,
-            "ztCount": 3,
-            "signal": "资金流出"
-          },
-          {
-            "name": "机器人概念",
-            "netInflow": -96.9,
-            "changePct": -0.22,
-            "leader": "每日互动",
-            "inflowRatio": -3.7,
-            "ztCount": 3,
-            "signal": "资金流出"
-          },
-          {
-            "name": "国企改革",
-            "netInflow": -94.7,
-            "changePct": 0.38,
-            "leader": "南宁百货",
-            "inflowRatio": -3.0,
-            "ztCount": 15,
-            "signal": "高位兑现"
-          }
-        ]
+        "topInflowConcepts": [],
+        "topOutflowConcepts": []
       },
       "themes": {
         "primary": {
