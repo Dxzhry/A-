@@ -174,11 +174,12 @@
 
   // ==================== 渲染总入口 ====================
   function renderAll() {
-    const rec = appData.records[currentDate];
+        renderDateSelector();
+        const rec = appData.records[currentDate];
     if (!rec) return;
+    
 
-    renderDateSelector();
-    renderMarket(rec);
+      renderMarket(rec);
     renderSentiment(rec);
     renderLadder(rec);
     renderCapital(rec);
