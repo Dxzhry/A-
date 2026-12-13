@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A股每日复盘终端 · 资金流向与情绪监控</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <h1 class="brand-title">A股每日复盘终端</h1>
+          <span class="brand-sub" id="dataSourceBadge">资金流向 · 情绪周期 · 连板天梯 · 主线演变</span>
+        </div>
+      </div>
+
+      <div class="date-controls">
+        <button class="icon-btn" id="prevDateBtn" title="上一个交易日">◀</button>
+        <select id="dateSelect" class="date-select" aria-label="选择复盘日期"></select>
+        <button class="icon-btn" id="nextDateBtn" title="下一个交易日">▶</button>
+        <button class="btn btn-ghost btn-sm" id="addDateBtn" title="新增交易日复盘记录">+ 新增日期</button>
+      </div>
+    </div>
+
+    <nav class="topbar-nav">
+      <a href="#sec-market" class="nav-link active">指数成交</a>
+      <a href="#sec-sentiment" class="nav-link">情绪指标</a>
+      <a href="#sec-ladder" class="nav-link">连板天梯</a>
+      <a href="#sec-capital" class="nav-link">资金流向</a>
+      <a href="#sec-themes" class="nav-link">主线复盘</a>
+      <a href="#sec-newhigh" class="nav-link">60日新高</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button class="btn btn-primary btn-sm" id="refreshLiveBtn" title="调用本地脚本拉取最新A股收盘数据">
+        <span class="btn-icon">↻</span> 拉取收盘数据
+      </button>
+      <button class="btn btn-ghost btn-sm" id="exportBtn" title="导出本地复盘数据备份">导出</button>
+      <label class="btn btn-ghost btn-sm" for="importFile" title="导入JSON备份">导入</label>
+      <input type="file" id="importFile" accept=".json" hidden />
+      <button class="icon-btn" id="themeToggleBtn" title="切换深色/浅色主题">☀</button>
+    </div>
+  </header>
+
+  <!-- 状态提示条 -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <main class="container">
+    <!-- ==================== 1. 每日成交 & 主要指数 ==================== -->
+    <section id="sec-market" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">01 · 每日成交与主要指数</h2>
+          <p class="section-desc" id="marketMetaLine">数据日期：--</p>
+        </div>
+        <div class="market-badges" id="marketQuickBadges"></div>
+      </div>
+
+      <div class="market-top-grid">
+        <!-- 两市成交额主卡片 -->
+        <div class="card turnover-hero">
+          <div class="card-label">两市总成交额（沪深京）</div>
+          <div class="turnover-main">
+            <span class="hero-num" id="totalTurnoverVal">--</span>
+            <span class="hero-unit">亿元</span>
+            <span class="pill" id="turnoverDiffBadge">--</span>
+          </div>
+          <div class="turnover-sub-grid">
+            <div class="sub-stat">
+              <span class="muted">前一日成交</span>
+              <strong id="prevTurnoverVal">--</strong>
+            </div>
+            <div class="sub-stat">
+              <span class="muted">5日均量</span>
+              <strong id="ma5TurnoverVal">--</strong>
+            </div>
+            <div class="sub-stat">
+              <span class="muted">量能状态</span>
+              <strong id="volumeStateVal">--</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- 市场广度 & 涨跌分布 -->
+        <div class="card breadth-card">
+          <div class="card-header-inline">
+            <span class="card-label">全市场涨跌分布 & 赚钱效应</span>
+            <span class="median-pill" id="medianChangeVal">涨跌幅中位数 --</span>
+          </div>
+          <div class="breadth-numbers">
+            <div class="b-item up">
+              <span class="b-label">上涨</span>
+              <strong id="upCountVal">--</strong>
+            </div>
+            <div class="b-item flat">
+              <span class="b-label">平盘</span>
+              <strong id="flatCountVal">--</strong>
+            </div>
+            <div class="b-item down">
+              <span class="b-label">下跌</span>
+              <strong id="downCountVal">--</strong>
+            </div>
+            <div class="b-item">
+              <span class="b-label">红盘率</span>
+              <strong id="upPctVal">--</strong>
+            </div>
+          </div>
+          <div class="breadth-bar">
+            <div class="bar-up" id="barUp" style="width: 50%"></div>
+            <div class="bar-flat" id="barFlat" style="width: 5%"></div>
+            <div class="bar-down" id="barDown" style="width: 45%"></div>
+          </div>
+          <div class="breadth-hint" id="breadthHint"></div>
+        </div>
+      </div>
+
+      <!-- 主要指数网格 -->
+      <div class="indices-grid" id="indicesGrid"></div>
+    </section>
+
+    <!-- ==================== 2. 情绪指标监控 ==================== -->
+    <section id="sec-sentiment" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">02 · 市场情绪指标与周期监控</h2>
+          <p class="section-desc">聚焦涨跌停家数、炸板率、昨日涨停溢价率及连板晋级率，定位短线情绪拐点</p>
+        </div>
+      </div>
+
+      <div class="sentiment-layout">
+        <!-- 左侧：情绪温度计 & 核心情绪指标 -->
+        <div class="card sentiment-overview">
+          <div class="sentiment-gauge-wrap">
+            <div id="sentimentGaugeChart" class="gauge-chart"></div>
+            <div class="sentiment-stage-box">
+              <span class="stage-tag" id="sentimentStageTag">--</span>
+              <p class="stage-desc" id="sentimentStageDesc">--</p>
+            </div>
+          </div>
+
+          <div class="kpi-grid-4">
+            <div class="kpi-box">
+              <span class="kpi-label">涨停家数</span>
+              <strong class="kpi-val up" id="limitUpVal">--</strong>
+              <span class="kpi-sub" id="limitUpDetail">自然 -- / 一字 --</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">跌停家数</span>
+              <strong class="kpi-val down" id="limitDownVal">--</strong>
+              <span class="kpi-sub" id="bigLossDetail">大面(&lt;-7%) -- 家</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">今日炸板率</span>
+              <strong class="kpi-val" id="brokenRateVal">--</strong>
+              <span class="kpi-sub" id="brokenCountDetail">炸板 -- 家</span>
+              <div class="mini-progress"><div id="brokenRateBar" class="mini-progress-fill"></div></div>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-label">昨日涨停溢价</span>
+              <strong class="kpi-val" id="prevLimitUpVal">--</strong>
+              <span class="kpi-sub" id="prevContVal">昨日连板溢价 --</span>
+            </div>
+          </div>
+
+          <div class="promotion-section">
+            <div class="sub-header">连板晋级率（短线接力生态）</div>
+            <div class="promotion-grid" id="promotionGrid"></div>
+          </div>
+        </div>
+
+        <!-- 右侧：情绪周期趋势图 -->
+        <div class="card chart-card">
+          <div class="card-header-inline">
+            <div>
+              <h3 class="card-title">近期涨跌停与炸板率演变</h3>
+              <span class="muted">观察情绪周期（冰点 → 启动 → 发酵 → 高潮 → 分歧）</span>
+            </div>
+            <div class="tab-pills" id="sentimentChartTabs">
+              <button class="tab-pill active" data-mode="limit">涨跌停 & 炸板率</button>
+              <button class="tab-pill" data-mode="score">情绪分 & 最高连板</button>
+            </div>
+          </div>
+          <div id="sentimentTrendChart" class="chart-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. 连板天梯（可点开板块） ==================== -->
+    <section id="sec-ladder" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">03 · 连板天梯交互看板</h2>
+          <p class="section-desc">点击任意连板高度板块展开查看全部标的、成交额、封单与核心炒作概念；点击概念标签可跨梯队高亮共振股</p>
+        </div>
+        <div class="ladder-controls">
+          <button class="btn btn-ghost btn-sm" id="toggleAllTiersBtn">展开全部梯队</button>
+          <button class="btn btn-ghost btn-sm" id="clearConceptFilterBtn" style="display:none">清除概念筛选</button>
+        </div>
+      </div>
+
+      <!-- 连板概念共振热词条 -->
+      <div class="card concept-resonance-bar">
+        <span class="resonance-title">连板概念共振 Top：</span>
+        <div class="concept-chips" id="ladderConceptChips"></div>
+      </div>
+
+      <!-- 连板高度板块网格（每个连板都是独立可点击板块） -->
+      <div class="ladder-tiers-grid" id="ladderTiersGrid"></div>
+
+      <!-- 选中连板板块的详情面板 -->
+      <div class="card ladder-detail-panel" id="ladderDetailPanel">
+        <div class="detail-panel-header">
+          <div>
+            <h3 class="card-title" id="detailTierTitle">请选择上方连板板块</h3>
+            <span class="muted" id="detailTierMeta"></span>
+          </div>
+          <div class="detail-panel-actions">
+            <input type="text" id="ladderSearchInput" class="search-input" placeholder="筛选标的/代码/概念..." />
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>标的 / 代码</th>
+                <th>连板 / 板型</th>
+                <th class="num">成交额(亿)</th>
+                <th class="num">换手率</th>
+                <th class="num">封单额(亿)</th>
+                <th>首封 / 炸板</th>
+                <th>主要核心炒作概念</th>
+                <th>驱动与连板逻辑</th>
+              </tr>
+            </thead>
+            <tbody id="ladderDetailTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. 资金流向监控 ==================== -->
+    <section id="sec-capital" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">04 · 资金流向与融资规模监控</h2>
+          <p class="section-desc">追踪市场成交量能、两融杠杆资金规模、全市场主力资金净流向及最核心概念板块吸金排行</p>
+        </div>
+      </div>
+
+      <!-- 4大资金核心指标卡片 -->
+      <div class="capital-kpi-grid">
+        <div class="card cap-kpi">
+          <span class="kpi-label">当日主力资金净流入</span>
+          <strong class="cap-val" id="mainNetInflowVal">--</strong>
+          <span class="kpi-sub" id="superLargeDetail">超大单 -- / 大单 --</span>
+        </div>
+        <div class="card cap-kpi">
+          <span class="kpi-label">两市融资余额规模</span>
+          <strong class="cap-val neutral" id="marginBalanceVal">--</strong>
+          <span class="kpi-sub" id="marginNetBuyDetail">单日融资净买入 --</span>
+        </div>
+        <div class="card cap-kpi">
+          <span class="kpi-label">当日成交额 / 5日均量</span>
+          <strong class="cap-val neutral" id="capTurnoverVal">--</strong>
+          <span class="kpi-sub" id="capTurnoverRatio">较5日均量 --</span>
+        </div>
+        <div class="card cap-kpi">
+          <span class="kpi-label">资金分层结构（亿）</span>
+          <div class="flow-breakdown" id="flowBreakdownBars"></div>
+        </div>
+      </div>
+
+      <div class="capital-main-grid">
+        <!-- 最核心的主力资金流入概念板块 -->
+        <div class="card concept-flow-card">
+          <div class="card-header-inline">
+            <div>
+              <h3 class="card-title">核心概念板块主力资金流向</h3>
+              <span class="muted">识别真主升吸金方向与资金流出方向</span>
+            </div>
+            <div class="tab-pills" id="conceptFlowTabs">
+              <button class="tab-pill active" data-flow="inflow">主力净流入 Top</button>
+              <button class="tab-pill" data-flow="outflow">主力净流出 Top</button>
+            </div>
+          </div>
+          <div class="concept-flow-list" id="conceptFlowList"></div>
+        </div>
+
+        <!-- 资金趋势双图 -->
+        <div class="capital-charts-col">
+          <div class="card chart-card">
+            <div class="card-header-inline">
+              <h3 class="card-title">两市成交额 & 每日主力资金净流向</h3>
+              <span class="muted">单位：亿元</span>
+            </div>
+            <div id="capitalFlowChart" class="chart-box-sm"></div>
+          </div>
+          <div class="card chart-card">
+            <div class="card-header-inline">
+              <h3 class="card-title">融资余额规模变化趋势</h3>
+              <span class="muted">杠杆资金风险偏好（单位：亿元）</span>
+            </div>
+            <div id="marginTrendChart" class="chart-box-sm"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. 每日领涨主线 & 第二主线（可记录交互） ==================== -->
+    <section id="sec-themes" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">05 · 每日领涨主线 & 第二主线复盘日志</h2>
+          <p class="section-desc">支持按交易日自由记录、编辑与回溯主线切换脉络，自动本地保存并支持导出备份</p>
+        </div>
+        <button class="btn btn-primary btn-sm" id="editThemeBtn">✎ 编辑当日主线与复盘</button>
+      </div>
+
+      <div class="themes-grid">
+        <!-- 领涨主线（主线一） -->
+        <div class="card theme-card primary-theme">
+          <div class="theme-card-top">
+            <span class="theme-rank-badge primary">今日领涨主线 · 主线一</span>
+            <div class="theme-badges">
+              <span class="rating-badge" id="primaryRating">S</span>
+              <span class="stage-pill" id="primaryStage">--</span>
+            </div>
+          </div>
+          <h3 class="theme-name" id="primaryName">--</h3>
+          <div class="theme-metrics">
+            <span>板块涨幅：<strong id="primaryChange" class="up">--</strong></span>
+            <span>主力净流入：<strong id="primaryInflow" class="up">--</strong></span>
+          </div>
+          <div class="theme-leaders-wrap">
+            <span class="muted">核心龙头 / 中军：</span>
+            <div class="leader-chips" id="primaryLeaders"></div>
+          </div>
+          <p class="theme-logic" id="primaryLogic">--</p>
+        </div>
+
+        <!-- 第二主线（主线二） -->
+        <div class="card theme-card secondary-theme">
+          <div class="theme-card-top">
+            <span class="theme-rank-badge secondary">今日第二主线 · 主线二</span>
+            <div class="theme-badges">
+              <span class="rating-badge secondary" id="secondaryRating">A</span>
+              <span class="stage-pill" id="secondaryStage">--</span>
+            </div>
+          </div>
+          <h3 class="theme-name" id="secondaryName">--</h3>
+          <div class="theme-metrics">
+            <span>板块涨幅：<strong id="secondaryChange" class="up">--</strong></span>
+            <span>主力净流入：<strong id="secondaryInflow" class="up">--</strong></span>
+          </div>
+          <div class="theme-leaders-wrap">
+            <span class="muted">核心龙头 / 中军：</span>
+            <div class="leader-chips" id="secondaryLeaders"></div>
+          </div>
+          <p class="theme-logic" id="secondaryLogic">--</p>
+        </div>
+      </div>
+
+      <!-- 支线题材 & 复盘笔记 -->
+      <div class="card notes-card">
+        <div class="notes-header">
+          <div>
+            <span class="muted">轮动支线题材：</span>
+            <span class="side-themes-list" id="sideThemesList"></span>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="quickEditNotesBtn">修改复盘计划</button>
+        </div>
+        <div class="notes-body">
+          <div class="notes-label">当日复盘总结 & 明日应对策略</div>
+          <p id="dailyNotesText" class="notes-text">--</p>
+        </div>
+      </div>
+
+      <!-- 历史主线演变时间轴 -->
+      <div class="card timeline-card">
+        <div class="card-header-inline">
+          <div>
+            <h3 class="card-title">多日主线演变时间轴</h3>
+            <span class="muted">点击任意日期行即可快速切换查看当日全量复盘数据</span>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table timeline-table">
+            <thead>
+              <tr>
+                <th>日期</th>
+                <th>情绪阶段 / 评分</th>
+                <th class="num">成交额(亿)</th>
+                <th>领涨主线（主线一）</th>
+                <th>第二主线（主线二）</th>
+                <th>核心复盘要点</th>
+              </tr>
+            </thead>
+            <tbody id="themeTimelineTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. 每日60日新高标的监控 ==================== -->
+    <section id="sec-newhigh" class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">06 · 每日60日新高标的监控</h2>
+          <p class="section-desc">追踪趋势突破与机构/大资金抱团方向，附实时换手率、成交额及同花顺核心概念</p>
+        </div>
+        <div class="ladder-controls">
+          <span class="pill up" id="newHighCountBadge">今日 0 只</span>
+          <button class="btn btn-ghost btn-sm" id="clearHighConceptBtn" style="display:none">清除概念筛选</button>
+        </div>
+      </div>
+
+      <!-- 60日新高概念共振条 -->
+      <div class="card concept-resonance-bar">
+        <span class="resonance-title">60日新高概念分布 Top：</span>
+        <div class="concept-chips" id="newHighConceptChips"></div>
+      </div>
+
+      <div class="card ladder-detail-panel">
+        <div class="detail-panel-header">
+          <div class="tab-pills" id="newHighSortTabs">
+            <button class="tab-pill active" data-sort="turnover">按成交额排序</button>
+            <button class="tab-pill" data-sort="changePct">按涨跌幅排序</button>
+            <button class="tab-pill" data-sort="turnoverRate">按换手率排序</button>
+          </div>
+          <div class="detail-panel-actions">
+            <input type="text" id="newHighSearchInput" class="search-input" placeholder="搜索60日新高标的/代码/概念..." />
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>标的 / 代码</th>
+                <th class="num">最新价</th>
+                <th class="num">涨跌幅</th>
+                <th class="num">换手率</th>
+                <th class="num">成交额(亿)</th>
+                <th>形态标签</th>
+                <th>同花顺核心概念</th>
+                <th>概念解析 / 核心逻辑</th>
+              </tr>
+            </thead>
+            <tbody id="newHighTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>A股每日复盘终端 · 本地交互版</span>
+    <span>提示：红涨绿跌 · 运行 <code>python3 server.py</code> 可开启一键拉取实时收盘数据与本地JSON自动持久化</span>
+  </footer>
+
+  <!-- ==================== 弹窗：编辑主线与复盘 ==================== -->
+  <div class="modal-backdrop" id="themeModal" hidden>
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="themeModalTitle">编辑当日主线与复盘笔记</h3>
+        <button class="icon-btn" id="closeThemeModal">✕</button>
+      </div>
+      <form id="themeForm" class="modal-body">
+        <div class="form-section-title">主线一（今日领涨主线）</div>
+        <div class="form-grid-2">
+          <label>主线名称
+            <input type="text" id="fPrimaryName" required placeholder="如：AI算力（液冷/CPO）" />
+          </label>
+          <div class="form-grid-2-inner">
+            <label>强度评级
+              <select id="fPrimaryRating">
+                <option value="S">S（绝对主线）</option>
+                <option value="A+">A+（强主线）</option>
+                <option value="A">A（主线）</option>
+                <option value="A-">A-（次强）</option>
+                <option value="B+">B+（轮动）</option>
+                <option value="B">B（弱轮动）</option>
+              </select>
+            </label>
+            <label>周期阶段
+              <input type="text" id="fPrimaryStage" placeholder="主升发酵 / 首日启动 / 分歧" />
+            </label>
+          </div>
+        </div>
+        <div class="form-grid-3">
+          <label>板块涨幅 (%)
+            <input type="number" step="0.01" id="fPrimaryChange" />
+          </label>
+          <label>主力净流入 (亿)
+            <input type="number" step="0.1" id="fPrimaryInflow" />
+          </label>
+          <label>核心龙头/中军（逗号分隔）
+            <input type="text" id="fPrimaryLeaders" placeholder="龙头A(5板), 中军B" />
+          </label>
+        </div>
+        <label>核心驱动逻辑
+          <textarea id="fPrimaryLogic" rows="2" placeholder="记录催化消息、资金性质、梯队结构..."></textarea>
+        </label>
+
+        <div class="form-section-title">主线二（今日第二主线）</div>
+        <div class="form-grid-2">
+          <label>第二主线名称
+            <input type="text" id="fSecondaryName" required placeholder="如：人形机器人" />
+          </label>
+          <div class="form-grid-2-inner">
+            <label>强度评级
+              <select id="fSecondaryRating">
+                <option value="S">S</option>
+                <option value="A+">A+</option>
+                <option value="A">A</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B">B</option>
+              </select>
+            </label>
+            <label>周期阶段
+              <input type="text" id="fSecondaryStage" placeholder="发酵加速 / 轮动活跃" />
+            </label>
+          </div>
+        </div>
+        <div class="form-grid-3">
+          <label>板块涨幅 (%)
+            <input type="number" step="0.01" id="fSecondaryChange" />
+          </label>
+          <label>主力净流入 (亿)
+            <input type="number" step="0.1" id="fSecondaryInflow" />
+          </label>
+          <label>核心龙头/中军（逗号分隔）
+            <input type="text" id="fSecondaryLeaders" placeholder="先锋A(3板), 弹性B(20cm)" />
+          </label>
+        </div>
+        <label>驱动与轮动逻辑
+          <textarea id="fSecondaryLogic" rows="2"></textarea>
+        </label>
+
+        <div class="form-section-title">支线与复盘计划</div>
+        <label>轮动支线题材（逗号分隔）
+          <input type="text" id="fSideThemes" placeholder="国产芯片, 低空经济, 固态电池" />
+        </label>
+        <label>当日复盘总结 & 明日操盘计划
+          <textarea id="fNotes" rows="3" placeholder="记录明日观察锚点、强弱切换预期、风控纪律..."></textarea>
+        </label>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost" id="cancelThemeModal">取消</button>
+          <button type="submit" class="btn btn-primary">保存复盘记录</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== 弹窗：新增日期 ==================== -->
+  <div class="modal-backdrop" id="addDateModal" hidden>
+    <div class="modal modal-sm">
+      <div class="modal-header">
+        <h3>新增交易日复盘记录</h3>
+        <button class="icon-btn" id="closeAddDateModal">✕</button>
+      </div>
+      <form id="addDateForm" class="modal-body">
+        <label>交易日期
+          <input type="date" id="newDateInput" required />
+        </label>
+        <p class="muted" style="margin-top:8px;font-size:12px;">
+          创建后将基于最近交易日结构生成空白模板，你可以直接录入当日主线与复盘，或点击「拉取收盘数据」自动填充真实行情。
+        </p>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost" id="cancelAddDateModal">取消</button>
+          <button type="submit" class="btn btn-primary">创建并切换</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="data/review_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
