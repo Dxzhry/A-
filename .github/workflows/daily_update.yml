@@ -1,0 +1,36 @@
+name: 每日收盘自动更新A股复盘数据
+
+on:
+  schedule:
+    # 北京时间周一至周五 15:15（UTC 07:15）自动拉取最新收盘数据
+    - cron: "15 7 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 采集当日A股收盘数据
+        run: python fetch_data.py
+
+      - name: 提交并推送最新复盘数据
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/daily_records.json data/review_data.js
+          git diff --cached --quiet || git commit -m "chore: 自动更新A股收盘复盘数据"
+          git push
