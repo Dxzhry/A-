@@ -22,15 +22,23 @@ jobs:
           python-version: "3.11"
 
       - name: 安装依赖
-        run: pip install -r requirements.txt
+        run: pip install akshare pandas requests
 
       - name: 采集当日A股收盘数据
-        run: python fetch_data.py
+        run: |
+          SCRIPT=$(find . -maxdepth 3 -name "fetch_data.py" | head -n 1)
+          if [ -z "$SCRIPT" ]; then
+            echo "未找到 fetch_data.py，当前目录文件："
+            find . -maxdepth 3
+            exit 1
+          fi
+          echo "运行采集脚本: $SCRIPT"
+          python "$SCRIPT"
 
       - name: 提交并推送最新复盘数据
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/daily_records.json data/review_data.js
+          git add -A
           git diff --cached --quiet || git commit -m "chore: 自动更新A股收盘复盘数据"
           git push
