@@ -1,11 +1,12 @@
 // 自动生成的本地数据快照（供 index.html 直接双击打开使用）
 window.ASHARE_REVIEW_DATA = {
   "meta": {
-    "lastUpdated": "2026-12-13 13:17:10",
+    "lastUpdated": "2026-12-14 09:42:56",
     "source": "ths_tencent_live",
     "note": "同花顺核心概念 + 腾讯/新浪/东财多源收盘数据"
   },
   "dates": [
+    "2026-12-14",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
@@ -133,6 +134,17 @@ window.ASHARE_REVIEW_DATA = {
       "marginBalance": 22059.7,
       "maxBoard": 5,
       "sentimentScore": 71
+    },
+    {
+      "date": "12-14",
+      "turnover": 14991.0,
+      "limitUp": 50,
+      "limitDown": 6,
+      "brokenRate": 45.7,
+      "mainFlow": 0.0,
+      "marginBalance": 21969.6,
+      "maxBoard": 6,
+      "sentimentScore": 65
     }
   ],
   "records": {
@@ -3741,6 +3753,2460 @@ window.ASHARE_REVIEW_DATA = {
           "AI智能体"
         ],
         "notes": "周一大盘放量开门红，科技主线明确，重点跟踪前排连板与核心中军。"
+      }
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "weekday": "周一",
+      "marketSummary": {
+        "totalTurnover": 14991.0,
+        "prevTurnover": 17248.0,
+        "turnoverDiff": -2257.0,
+        "turnoverDiffPct": -13.09,
+        "ma5Turnover": 17402.0,
+        "upCount": 3450,
+        "flatCount": 155,
+        "downCount": 1614,
+        "medianChange": 0.0,
+        "upPct": 66.1
+      },
+      "indices": [
+        {
+          "name": "上证指数",
+          "code": "000001",
+          "close": 3632.59,
+          "changePct": 0.1,
+          "changeVal": 3.49,
+          "turnover": 7144.0
+        },
+        {
+          "name": "深证成指",
+          "code": "399001",
+          "close": 10748.88,
+          "changePct": 0.6,
+          "changeVal": 64.52,
+          "turnover": 7751.0
+        },
+        {
+          "name": "创业板指",
+          "code": "399006",
+          "close": 2322.64,
+          "changePct": 0.25,
+          "changeVal": 5.68,
+          "turnover": 3331.0
+        },
+        {
+          "name": "科创50",
+          "code": "000688",
+          "close": 1333.12,
+          "changePct": -1.1,
+          "changeVal": -14.85,
+          "turnover": 998.0
+        },
+        {
+          "name": "北证50",
+          "code": "899050",
+          "close": 820.63,
+          "changePct": 1.22,
+          "changeVal": 9.87,
+          "turnover": 96.0
+        },
+        {
+          "name": "沪深300",
+          "code": "000300",
+          "close": 3998.25,
+          "changePct": 0.21,
+          "changeVal": 8.5,
+          "turnover": 4046.0
+        },
+        {
+          "name": "中证1000",
+          "code": "000852",
+          "close": 6173.74,
+          "changePct": 0.62,
+          "changeVal": 37.83,
+          "turnover": 2820.0
+        }
+      ],
+      "sentiment": {
+        "limitUp": 50,
+        "naturalLimitUp": 44,
+        "oneWordLimitUp": 6,
+        "limitDown": 6,
+        "brokenCount": 42,
+        "brokenRate": 45.7,
+        "prevLimitUpAvg": 3.41,
+        "prevContinuousAvg": 3.07,
+        "promotionRates": [
+          {
+            "label": "1进2",
+            "rate": 23.8,
+            "detail": "10/42"
+          },
+          {
+            "label": "2进3",
+            "rate": 27.3,
+            "detail": "3/11"
+          },
+          {
+            "label": "3进4",
+            "rate": 33.3,
+            "detail": "1/3"
+          },
+          {
+            "label": "4板+",
+            "rate": 100.0,
+            "detail": "1/1"
+          }
+        ],
+        "score": 65,
+        "stage": "偏强活跃期",
+        "stageDesc": "结构性赚钱效应良好，红盘率 66.1%，主线承接有力",
+        "bigLossCount": 0
+      },
+      "ladder": [
+        {
+          "boards": 6,
+          "title": "6连板 · 空间龙",
+          "promotionRate": "5进6 晋级率 100.0% (1/1)",
+          "stocks": [
+            {
+              "name": "西安饮食",
+              "code": "000721",
+              "turnover": 16.23,
+              "turnoverRate": 31.6,
+              "sealAmount": 0.56,
+              "firstSealTime": "09:25:00",
+              "openTimes": 8,
+              "boardType": "分歧回封",
+              "concepts": [
+                "预制菜",
+                "职业教育",
+                "国企改革",
+                "独角兽概念",
+                "西部大开发"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 9/7）"
+            }
+          ]
+        },
+        {
+          "boards": 5,
+          "title": "5连板",
+          "promotionRate": "今日无该高度连板（梯队断层）",
+          "stocks": []
+        },
+        {
+          "boards": 4,
+          "title": "4连板",
+          "promotionRate": "3进4 晋级率 33.3% (1/3)",
+          "stocks": [
+            {
+              "name": "华新精科",
+              "code": "603370",
+              "turnover": 1.7,
+              "turnoverRate": 6.1,
+              "sealAmount": 0.88,
+              "firstSealTime": "09:30:06",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "人形机器人",
+                "工业母机",
+                "新能源汽车",
+                "比亚迪概念",
+                "家用电器",
+                "储能"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 4/4）"
+            }
+          ]
+        },
+        {
+          "boards": 3,
+          "title": "3连板",
+          "promotionRate": "2进3 晋级率 27.3% (3/11)",
+          "stocks": [
+            {
+              "name": "一鸣食品",
+              "code": "605179",
+              "turnover": 11.87,
+              "turnoverRate": 11.6,
+              "sealAmount": 0.11,
+              "firstSealTime": "09:39:32",
+              "openTimes": 2,
+              "boardType": "分歧回封",
+              "concepts": [
+                "乳业",
+                "三胎概念",
+                "乡村振兴",
+                "冷链物流",
+                "共同富裕示范区",
+                "长三角一体化"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 5/4）"
+            },
+            {
+              "name": "望变电气",
+              "code": "603191",
+              "turnover": 5.39,
+              "turnoverRate": 12.7,
+              "sealAmount": 0.38,
+              "firstSealTime": "09:49:09",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "雅下水电概念",
+                "智能电网",
+                "储能",
+                "一带一路",
+                "特钢概念",
+                "工业互联网"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 3/3）"
+            },
+            {
+              "name": "浙大网新",
+              "code": "600797",
+              "turnover": 1.58,
+              "turnoverRate": 1.7,
+              "sealAmount": 8.96,
+              "firstSealTime": "09:25:00",
+              "openTimes": 0,
+              "boardType": "一字板",
+              "concepts": [
+                "华为鲲鹏",
+                "华为昇腾",
+                "云计算",
+                "阿里巴巴概念",
+                "蚂蚁集团概念",
+                "人工智能"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 3/3）"
+            }
+          ]
+        },
+        {
+          "boards": 2,
+          "title": "2连板",
+          "promotionRate": "1进2 晋级率 23.8% (10/42)",
+          "stocks": [
+            {
+              "name": "华电辽能",
+              "code": "600396",
+              "turnover": 10.2,
+              "turnoverRate": 7.1,
+              "sealAmount": 3.14,
+              "firstSealTime": "09:46:32",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "碳中和",
+                "储能",
+                "海工装备",
+                "风电",
+                "绿色电力",
+                "超超临界发电"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "云鼎科技",
+              "code": "000409",
+              "turnover": 9.84,
+              "turnoverRate": 15.0,
+              "sealAmount": 0.37,
+              "firstSealTime": "09:30:00",
+              "openTimes": 2,
+              "boardType": "分歧回封",
+              "concepts": [
+                "华为盘古",
+                "华为昇腾",
+                "国产操作系统",
+                "卫星导航",
+                "工业互联网",
+                "煤化工概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "九安医疗",
+              "code": "002432",
+              "turnover": 4.07,
+              "turnoverRate": 1.4,
+              "sealAmount": 4.01,
+              "firstSealTime": "09:25:00",
+              "openTimes": 0,
+              "boardType": "一字板",
+              "concepts": [
+                "血氧仪",
+                "智能穿戴",
+                "小米概念",
+                "智能医疗",
+                "医疗器械概念",
+                "创投"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "杭州热电",
+              "code": "605011",
+              "turnover": 4.01,
+              "turnoverRate": 5.9,
+              "sealAmount": 0.47,
+              "firstSealTime": "10:03:30",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "绿色电力",
+                "国企改革",
+                "煤炭概念",
+                "碳中和"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "顺控发展",
+              "code": "003039",
+              "turnover": 3.84,
+              "turnoverRate": 4.9,
+              "sealAmount": 0.3,
+              "firstSealTime": "11:08:00",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "垃圾分类",
+                "地下管网",
+                "固废处理",
+                "绿色电力",
+                "乡村振兴",
+                "国企改革"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "康力源",
+              "code": "301287",
+              "turnover": 3.69,
+              "turnoverRate": 41.9,
+              "sealAmount": 0.13,
+              "firstSealTime": "09:31:00",
+              "openTimes": 6,
+              "boardType": "20cm涨停",
+              "concepts": [
+                "人工智能",
+                "物联网",
+                "跨境电商",
+                "体育产业",
+                "AIGC概念",
+                "养老概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "劲旅环境",
+              "code": "001230",
+              "turnover": 1.9,
+              "turnoverRate": 10.7,
+              "sealAmount": 3.25,
+              "firstSealTime": "09:32:21",
+              "openTimes": 2,
+              "boardType": "分歧回封",
+              "concepts": [
+                "垃圾分类",
+                "污水处理",
+                "数字经济",
+                "新能源汽车",
+                "人工智能",
+                "数据中心(AIDC)"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "杭钢股份",
+              "code": "600126",
+              "turnover": 1.77,
+              "turnoverRate": 0.8,
+              "sealAmount": 2.45,
+              "firstSealTime": "09:25:00",
+              "openTimes": 0,
+              "boardType": "一字板",
+              "concepts": [
+                "算力租赁",
+                "国资云",
+                "智慧城市",
+                "特钢概念",
+                "数据中心(AIDC)",
+                "阿里巴巴概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "航锦科技",
+              "code": "000818",
+              "turnover": 1.67,
+              "turnoverRate": 2.2,
+              "sealAmount": 1.3,
+              "firstSealTime": "09:25:00",
+              "openTimes": 0,
+              "boardType": "一字板",
+              "concepts": [
+                "算力租赁",
+                "东数西算(算力)",
+                "云计算",
+                "芯片概念",
+                "环氧丙烷",
+                "创投"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            },
+            {
+              "name": "大连热电",
+              "code": "600719",
+              "turnover": 0.35,
+              "turnoverRate": 1.3,
+              "sealAmount": 0.75,
+              "firstSealTime": "09:25:01",
+              "openTimes": 0,
+              "boardType": "一字板",
+              "concepts": [
+                "国企改革"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 2/2）"
+            }
+          ]
+        },
+        {
+          "boards": 1,
+          "title": "1板 · 首板全览",
+          "promotionRate": "今日首板共 35 家（全部列明）",
+          "stocks": [
+            {
+              "name": "东方海洋",
+              "code": "002086",
+              "turnover": 41.56,
+              "turnoverRate": 41.0,
+              "sealAmount": 0.69,
+              "firstSealTime": "10:00:33",
+              "openTimes": 2,
+              "boardType": "分歧回封",
+              "concepts": [
+                "预制菜",
+                "幽门螺杆菌概念",
+                "CRO概念",
+                "食品安全",
+                "基因测序",
+                "猴痘概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "五洲新春",
+              "code": "603667",
+              "turnover": 28.91,
+              "turnoverRate": 12.5,
+              "sealAmount": 0.96,
+              "firstSealTime": "09:30:03",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "减速器",
+                "人形机器人",
+                "汽车热管理",
+                "特斯拉概念",
+                "新能源汽车",
+                "风电"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "二六三",
+              "code": "002467",
+              "turnover": 17.27,
+              "turnoverRate": 23.2,
+              "sealAmount": 0.66,
+              "firstSealTime": "11:00:03",
+              "openTimes": 2,
+              "boardType": "分歧回封",
+              "concepts": [
+                "云办公",
+                "Web3.0",
+                "网络安全",
+                "小米概念",
+                "虚拟现实",
+                "在线教育"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 5/4）"
+            },
+            {
+              "name": "闽东电力",
+              "code": "000993",
+              "turnover": 10.91,
+              "turnoverRate": 19.1,
+              "sealAmount": 0.95,
+              "firstSealTime": "13:12:03",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "绿色电力",
+                "风电",
+                "航运概念",
+                "智能电网",
+                "创投",
+                "碳交易"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "嘉立创",
+              "code": "001232",
+              "turnover": 8.45,
+              "turnoverRate": 10.2,
+              "sealAmount": 0.23,
+              "firstSealTime": "09:33:00",
+              "openTimes": 7,
+              "boardType": "分歧回封",
+              "concepts": [
+                "PCB概念",
+                "人形机器人",
+                "芯片概念",
+                "独角兽概念",
+                "粤港澳大湾区",
+                "3D打印"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "顺钠股份",
+              "code": "000533",
+              "turnover": 8.34,
+              "turnoverRate": 12.3,
+              "sealAmount": 0.83,
+              "firstSealTime": "09:44:21",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "智能电网",
+                "核电",
+                "可控核聚变",
+                "充电桩",
+                "抽水蓄能",
+                "比亚迪概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "华电能源",
+              "code": "600726",
+              "turnover": 8.23,
+              "turnoverRate": 2.5,
+              "sealAmount": 0.54,
+              "firstSealTime": "10:17:20",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "超超临界发电",
+                "绿色电力",
+                "风电",
+                "黑龙江自贸区",
+                "国企改革",
+                "煤炭概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "长城汽车",
+              "code": "601633",
+              "turnover": 7.29,
+              "turnoverRate": 0.9,
+              "sealAmount": 1.81,
+              "firstSealTime": "09:36:39",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "新能源汽车",
+                "无人驾驶",
+                "雄安新区",
+                "燃料电池",
+                "宁德时代概念",
+                "智能座舱"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "精锻科技",
+              "code": "300258",
+              "turnover": 6.81,
+              "turnoverRate": 12.1,
+              "sealAmount": 0.21,
+              "firstSealTime": "10:24:09",
+              "openTimes": 3,
+              "boardType": "20cm涨停",
+              "concepts": [
+                "减速器",
+                "人形机器人",
+                "汽车热管理",
+                "特斯拉概念",
+                "新能源汽车",
+                "比亚迪概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "国茂股份",
+              "code": "603915",
+              "turnover": 6.75,
+              "turnoverRate": 5.9,
+              "sealAmount": 0.43,
+              "firstSealTime": "09:30:39",
+              "openTimes": 4,
+              "boardType": "分歧回封",
+              "concepts": [
+                "减速器",
+                "人形机器人",
+                "机器人概念",
+                "固废处理",
+                "光伏建筑一体化",
+                "高端装备"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "豫能控股",
+              "code": "001896",
+              "turnover": 5.99,
+              "turnoverRate": 4.3,
+              "sealAmount": 1.0,
+              "firstSealTime": "10:02:00",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "碳中和",
+                "虚拟电厂",
+                "光伏建筑一体化",
+                "风电",
+                "创投",
+                "充电桩"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "兰石重装",
+              "code": "603169",
+              "turnover": 5.59,
+              "turnoverRate": 6.9,
+              "sealAmount": 0.47,
+              "firstSealTime": "09:34:01",
+              "openTimes": 3,
+              "boardType": "分歧回封",
+              "concepts": [
+                "超超临界发电",
+                "光热发电",
+                "航空发动机",
+                "核电",
+                "一带一路",
+                "煤化工概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 8/4）"
+            },
+            {
+              "name": "新特电气",
+              "code": "301120",
+              "turnover": 5.26,
+              "turnoverRate": 17.7,
+              "sealAmount": 0.46,
+              "firstSealTime": "10:03:36",
+              "openTimes": 1,
+              "boardType": "20cm涨停",
+              "concepts": [
+                "智能电网",
+                "数据中心(AIDC)",
+                "光伏概念",
+                "核电",
+                "储能",
+                "水利"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "华东数控",
+              "code": "002248",
+              "turnover": 4.76,
+              "turnoverRate": 15.6,
+              "sealAmount": 0.41,
+              "firstSealTime": "10:16:54",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "工业母机",
+                "新型工业化",
+                "高端装备",
+                "核电",
+                "芯片概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 3/2）"
+            },
+            {
+              "name": "金开新能",
+              "code": "600821",
+              "turnover": 4.58,
+              "turnoverRate": 4.6,
+              "sealAmount": 0.65,
+              "firstSealTime": "10:00:43",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "碳交易",
+                "绿色电力",
+                "新疆振兴",
+                "天津自贸区",
+                "风电",
+                "储能"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "祥源文旅",
+              "code": "600576",
+              "turnover": 4.41,
+              "turnoverRate": 12.1,
+              "sealAmount": 0.21,
+              "firstSealTime": "09:38:10",
+              "openTimes": 6,
+              "boardType": "分歧回封",
+              "concepts": [
+                "IP经济(谷子经济)",
+                "旅游概念",
+                "手机游戏",
+                "文化传媒概念",
+                "网络游戏",
+                "元宇宙"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "传化智联",
+              "code": "002010",
+              "turnover": 4.14,
+              "turnoverRate": 3.2,
+              "sealAmount": 0.35,
+              "firstSealTime": "09:40:12",
+              "openTimes": 4,
+              "boardType": "分歧回封",
+              "concepts": [
+                "统一大市场",
+                "共同富裕示范区",
+                "一带一路",
+                "智能物流",
+                "车联网(车路协同)",
+                "区块链"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "海马汽车",
+              "code": "000572",
+              "turnover": 3.82,
+              "turnoverRate": 7.6,
+              "sealAmount": 0.13,
+              "firstSealTime": "09:51:39",
+              "openTimes": 3,
+              "boardType": "分歧回封",
+              "concepts": [
+                "网约车",
+                "乡村振兴",
+                "海南自贸区",
+                "新能源汽车",
+                "无人驾驶",
+                "车联网(车路协同)"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "中旗新材",
+              "code": "001212",
+              "turnover": 2.81,
+              "turnoverRate": 6.2,
+              "sealAmount": 1.03,
+              "firstSealTime": "14:18:36",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "先进封装",
+                "玻璃基板",
+                "芯片概念",
+                "粤港澳大湾区",
+                "装配式建筑",
+                "有机硅概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 4/2）"
+            },
+            {
+              "name": "腾龙股份",
+              "code": "603158",
+              "turnover": 2.72,
+              "turnoverRate": 6.3,
+              "sealAmount": 0.57,
+              "firstSealTime": "14:44:52",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "液冷服务器",
+                "特斯拉概念",
+                "比亚迪概念",
+                "新能源汽车",
+                "汽车电子",
+                "燃料电池"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "深圳瑞捷",
+              "code": "300977",
+              "turnover": 2.47,
+              "turnoverRate": 12.6,
+              "sealAmount": 0.18,
+              "firstSealTime": "09:41:03",
+              "openTimes": 1,
+              "boardType": "20cm涨停",
+              "concepts": [
+                "PCB概念",
+                "房屋检测",
+                "玻璃基板",
+                "数据中心(AIDC)",
+                "数字经济",
+                "碳中和"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "东瑞股份",
+              "code": "001201",
+              "turnover": 2.41,
+              "turnoverRate": 5.2,
+              "sealAmount": 0.64,
+              "firstSealTime": "09:37:42",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "猪肉",
+                "绿色电力",
+                "粤港澳大湾区"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "道恩股份",
+              "code": "002838",
+              "turnover": 2.03,
+              "turnoverRate": 2.2,
+              "sealAmount": 0.49,
+              "firstSealTime": "13:08:33",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "特斯拉概念",
+                "PEEK材料",
+                "比亚迪概念",
+                "小米概念",
+                "5G",
+                "可降解塑料"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "卧龙新能",
+              "code": "600173",
+              "turnover": 1.96,
+              "turnoverRate": 5.3,
+              "sealAmount": 0.29,
+              "firstSealTime": "13:02:19",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "机器人概念",
+                "风电",
+                "储能",
+                "手机游戏",
+                "网络游戏",
+                "物业管理"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 5/3）"
+            },
+            {
+              "name": "东尼电子",
+              "code": "603595",
+              "turnover": 1.92,
+              "turnoverRate": 2.9,
+              "sealAmount": 0.6,
+              "firstSealTime": "09:53:08",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "富士康概念",
+                "苹果概念",
+                "消费电子概念",
+                "无线充电",
+                "无线耳机",
+                "第三代半导体"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "天博智能",
+              "code": "603448",
+              "turnover": 1.86,
+              "turnoverRate": 16.6,
+              "sealAmount": 0.82,
+              "firstSealTime": "14:25:37",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "人形机器人",
+                "传感器",
+                "汽车热管理",
+                "新能源汽车",
+                "储能",
+                "数据中心(AIDC)"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "福瑞达",
+              "code": "600223",
+              "turnover": 1.62,
+              "turnoverRate": 2.7,
+              "sealAmount": 0.38,
+              "firstSealTime": "10:47:29",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "仿制药一致性评价",
+                "流感",
+                "医药电商",
+                "医美概念",
+                "腾讯概念",
+                "眼科医疗"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "首开股份",
+              "code": "600376",
+              "turnover": 1.5,
+              "turnoverRate": 2.2,
+              "sealAmount": 0.36,
+              "firstSealTime": "09:31:02",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "物业管理",
+                "租售同权",
+                "新型城镇化",
+                "雄安新区",
+                "国企改革",
+                "京津冀一体化"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "明新旭腾",
+              "code": "605068",
+              "turnover": 1.26,
+              "turnoverRate": 4.2,
+              "sealAmount": 0.1,
+              "firstSealTime": "10:30:13",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "人形机器人",
+                "华为汽车",
+                "长安汽车概念",
+                "比亚迪概念",
+                "新能源汽车",
+                "机器人概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "扬州金泉",
+              "code": "603307",
+              "turnover": 1.12,
+              "turnoverRate": 4.7,
+              "sealAmount": 0.09,
+              "firstSealTime": "10:55:45",
+              "openTimes": 4,
+              "boardType": "分歧回封",
+              "concepts": [
+                "露营经济",
+                "体育产业"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "华光环能",
+              "code": "600475",
+              "turnover": 1.02,
+              "turnoverRate": 1.0,
+              "sealAmount": 0.52,
+              "firstSealTime": "09:54:33",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "硅能源",
+                "氢能源",
+                "碳中和",
+                "固废处理",
+                "碳交易",
+                "化债概念(AMC概念)"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "宝明科技",
+              "code": "002992",
+              "turnover": 0.99,
+              "turnoverRate": 2.2,
+              "sealAmount": 0.58,
+              "firstSealTime": "13:56:45",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "PET铜箔",
+                "固态电池",
+                "PCB概念",
+                "消费电子概念",
+                "华为概念",
+                "无人机"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "共创草坪",
+              "code": "605099",
+              "turnover": 0.82,
+              "turnoverRate": 0.6,
+              "sealAmount": 0.26,
+              "firstSealTime": "09:35:02",
+              "openTimes": 0,
+              "boardType": "换手板",
+              "concepts": [
+                "足球概念",
+                "体育产业"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "中恒电气",
+              "code": "002364",
+              "turnover": 0.8,
+              "turnoverRate": 0.6,
+              "sealAmount": 2.65,
+              "firstSealTime": "09:25:00",
+              "openTimes": 0,
+              "boardType": "一字板",
+              "concepts": [
+                "5G",
+                "数据中心(AIDC)",
+                "东数西算(算力)",
+                "充电桩",
+                "核电",
+                "工业互联网"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            },
+            {
+              "name": "利仁科技",
+              "code": "001259",
+              "turnover": 0.28,
+              "turnoverRate": 1.6,
+              "sealAmount": 0.49,
+              "firstSealTime": "09:25:00",
+              "openTimes": 1,
+              "boardType": "分歧回封",
+              "concepts": [
+                "家用电器",
+                "露营经济",
+                "净水概念"
+              ],
+              "reason": "序号 概念名称 龙头股 概念解析 1（涨停统计 1/1）"
+            }
+          ]
+        }
+      ],
+      "newHigh60": [
+        {
+          "name": "电科网安",
+          "code": "002268",
+          "close": 25.73,
+          "changePct": 4.68,
+          "turnoverRate": 16.66,
+          "turnover": 35.63,
+          "highTag": "创60日新高",
+          "concepts": [
+            "数字货币",
+            "跨境支付(CIPS)",
+            "财税数字化",
+            "网络安全",
+            "移动支付",
+            "区块链"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "每日互动",
+          "code": "300766",
+          "close": 25.42,
+          "changePct": 4.87,
+          "turnoverRate": 31.55,
+          "turnover": 30.07,
+          "highTag": "创60日新高",
+          "concepts": [
+            "智谱AI",
+            "多模态AI",
+            "AI语料",
+            "百度概念",
+            "华为概念",
+            "抖音概念(字节概念)"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "五洲新春",
+          "code": "603667",
+          "close": 61.04,
+          "changePct": 10.0,
+          "turnoverRate": 12.51,
+          "turnover": 28.91,
+          "highTag": "创60日新高",
+          "concepts": [
+            "减速器",
+            "人形机器人",
+            "汽车热管理",
+            "特斯拉概念",
+            "新能源汽车",
+            "风电"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "中国中免",
+          "code": "601888",
+          "close": 54.03,
+          "changePct": 1.18,
+          "turnoverRate": 2.22,
+          "turnover": 23.62,
+          "highTag": "创60日新高",
+          "concepts": [
+            "免税店",
+            "中字头股票",
+            "旅游概念",
+            "国企改革",
+            "自由贸易港",
+            "央企国企改革"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "五 粮 液",
+          "code": "000858",
+          "close": 78.71,
+          "changePct": 1.42,
+          "turnoverRate": 0.75,
+          "turnover": 23.04,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "白酒概念",
+            "国企改革",
+            "西部大开发"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "北特科技",
+          "code": "603009",
+          "close": 70.89,
+          "changePct": -1.47,
+          "turnoverRate": 5.56,
+          "turnover": 13.66,
+          "highTag": "创60日新高",
+          "concepts": [
+            "人形机器人",
+            "汽车热管理",
+            "特斯拉概念",
+            "新能源汽车",
+            "比亚迪概念",
+            "一带一路"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "国电南瑞",
+          "code": "600406",
+          "close": 25.2,
+          "changePct": 1.2,
+          "turnoverRate": 0.65,
+          "turnover": 13.01,
+          "highTag": "创60日新高",
+          "concepts": [
+            "抽水蓄能",
+            "央企国企改革",
+            "充电桩",
+            "智能电网",
+            "PPP概念",
+            "一带一路"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "柯力传感",
+          "code": "603662",
+          "close": 61.78,
+          "changePct": -1.59,
+          "turnoverRate": 6.98,
+          "turnover": 12.14,
+          "highTag": "创60日新高",
+          "concepts": [
+            "人形机器人",
+            "机器视觉",
+            "传感器",
+            "物联网",
+            "数据中心(AIDC)",
+            "机器人概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "华翔股份",
+          "code": "603112",
+          "close": 23.04,
+          "changePct": 5.74,
+          "turnoverRate": 8.84,
+          "turnover": 10.69,
+          "highTag": "创60日新高",
+          "concepts": [
+            "3D打印",
+            "新能源汽车",
+            "机器人概念",
+            "光伏概念",
+            "DeepSeek概念",
+            "绿色电力"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "科森科技",
+          "code": "603626",
+          "close": 30.28,
+          "changePct": -2.32,
+          "turnoverRate": 5.9,
+          "turnover": 10.12,
+          "highTag": "创60日新高",
+          "concepts": [
+            "智能音箱",
+            "无线耳机",
+            "新型烟草(电子烟)",
+            "苹果概念",
+            "富士康概念",
+            "消费电子概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "鹿山新材",
+          "code": "603051",
+          "close": 29.49,
+          "changePct": 6.85,
+          "turnoverRate": 20.66,
+          "turnover": 9.87,
+          "highTag": "创60日新高",
+          "concepts": [
+            "人形机器人",
+            "柔性屏(折叠屏)",
+            "传感器",
+            "光伏概念",
+            "水利",
+            "HJT电池"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "恒立液压",
+          "code": "601100",
+          "close": 105.18,
+          "changePct": -0.78,
+          "turnoverRate": 0.67,
+          "turnover": 9.66,
+          "highTag": "创60日新高",
+          "concepts": [
+            "中国AI50",
+            "高端装备",
+            "无人驾驶"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "东鹏饮料",
+          "code": "605499",
+          "close": 127.38,
+          "changePct": 1.22,
+          "turnoverRate": 1.09,
+          "turnover": 9.38,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "乡村振兴",
+            "数字经济",
+            "粤港澳大湾区"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "同星科技",
+          "code": "301252",
+          "close": 51.51,
+          "changePct": 2.9,
+          "turnoverRate": 11.37,
+          "turnover": 8.33,
+          "highTag": "创60日新高",
+          "concepts": [
+            "人形机器人",
+            "汽车热管理",
+            "液冷服务器",
+            "空气能热泵",
+            "新能源汽车",
+            "冷链物流"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "福赛科技",
+          "code": "301529",
+          "close": 189.91,
+          "changePct": 2.01,
+          "turnoverRate": 6.56,
+          "turnover": 7.98,
+          "highTag": "创60日新高",
+          "concepts": [
+            "传感器",
+            "汽车电子",
+            "比亚迪概念",
+            "新能源汽车",
+            "5G",
+            "中俄贸易概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "同仁堂",
+          "code": "600085",
+          "close": 25.75,
+          "changePct": 3.91,
+          "turnoverRate": 2.2,
+          "turnover": 7.78,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "医药电商",
+            "流感",
+            "国企改革",
+            "DeepSeek概念",
+            "智能医疗"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "春秋航空",
+          "code": "601021",
+          "close": 46.3,
+          "changePct": 0.61,
+          "turnoverRate": 1.69,
+          "turnover": 7.72,
+          "highTag": "创60日新高",
+          "concepts": [
+            "免税店",
+            "跨境电商"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "智动力",
+          "code": "300686",
+          "close": 17.4,
+          "changePct": -9.04,
+          "turnoverRate": 15.0,
+          "turnover": 7.61,
+          "highTag": "创60日新高",
+          "concepts": [
+            "柔性屏(折叠屏)",
+            "OLED",
+            "石墨烯",
+            "富士康概念",
+            "消费电子概念",
+            "华为概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "平高电气",
+          "code": "600312",
+          "close": 25.35,
+          "changePct": 2.47,
+          "turnoverRate": 2.23,
+          "turnover": 7.6,
+          "highTag": "创60日新高",
+          "concepts": [
+            "央企国企改革",
+            "国企改革",
+            "柔性直流输电",
+            "智能电网",
+            "特高压",
+            "一带一路"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "华润三九",
+          "code": "000999",
+          "close": 27.61,
+          "changePct": 2.26,
+          "turnoverRate": 1.65,
+          "turnover": 7.58,
+          "highTag": "创60日新高",
+          "concepts": [
+            "青蒿素",
+            "医药电商",
+            "流感",
+            "创新药",
+            "国企改革",
+            "央企国企改革"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "云南白药",
+          "code": "000538",
+          "close": 58.44,
+          "changePct": 1.32,
+          "turnoverRate": 0.71,
+          "turnover": 7.43,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "工业大麻",
+            "医美概念",
+            "华为概念",
+            "西部大开发",
+            "创新药"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "片仔癀",
+          "code": "600436",
+          "close": 145.9,
+          "changePct": 3.76,
+          "turnoverRate": 0.85,
+          "turnover": 7.4,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "医药电商",
+            "海峡两岸",
+            "肝炎概念",
+            "国企改革",
+            "创新药"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "洋河股份",
+          "code": "002304",
+          "close": 39.9,
+          "changePct": 3.5,
+          "turnoverRate": 1.24,
+          "turnover": 7.38,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "白酒概念",
+            "国企改革"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "科沃斯",
+          "code": "603486",
+          "close": 59.86,
+          "changePct": 0.27,
+          "turnoverRate": 2.07,
+          "turnover": 7.18,
+          "highTag": "创60日新高",
+          "concepts": [
+            "语音技术",
+            "智能家居",
+            "家用电器",
+            "机器人概念",
+            "人工智能",
+            "数据中心(AIDC)"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "丰立智能",
+          "code": "301368",
+          "close": 39.53,
+          "changePct": 13.66,
+          "turnoverRate": 14.2,
+          "turnover": 6.69,
+          "highTag": "创60日新高",
+          "concepts": [
+            "减速器",
+            "人形机器人",
+            "智能座舱",
+            "机器人概念",
+            "新能源汽车",
+            "农机"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "开润股份",
+          "code": "300577",
+          "close": 23.95,
+          "changePct": 1.23,
+          "turnoverRate": 19.08,
+          "turnover": 6.67,
+          "highTag": "创60日新高",
+          "concepts": [
+            "跨境电商",
+            "体育产业",
+            "IP经济(谷子经济)",
+            "小米概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "双汇发展",
+          "code": "000895",
+          "close": 27.94,
+          "changePct": 4.21,
+          "turnoverRate": 0.68,
+          "turnover": 6.52,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "猪肉",
+            "人造肉",
+            "预制菜",
+            "养鸡",
+            "统一大市场"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "艾为电子",
+          "code": "688798",
+          "close": 63.0,
+          "changePct": -4.55,
+          "turnoverRate": 7.54,
+          "turnover": 6.47,
+          "highTag": "创60日新高",
+          "concepts": [
+            "汽车芯片",
+            "MCU芯片",
+            "AI眼镜",
+            "芯片概念",
+            "小米概念",
+            "比亚迪概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "青岛啤酒",
+          "code": "600600",
+          "close": 59.33,
+          "changePct": -0.1,
+          "turnoverRate": 1.49,
+          "turnover": 6.3,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "啤酒概念",
+            "国企改革"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "安克创新",
+          "code": "300866",
+          "close": 126.69,
+          "changePct": 1.69,
+          "turnoverRate": 1.55,
+          "turnover": 6.16,
+          "highTag": "创60日新高",
+          "concepts": [
+            "无线充电",
+            "无线耳机",
+            "智能家居",
+            "消费电子概念",
+            "跨境电商",
+            "芯片概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "海天味业",
+          "code": "603288",
+          "close": 37.01,
+          "changePct": -0.54,
+          "turnoverRate": 0.29,
+          "turnover": 6.04,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "兆丰股份",
+          "code": "300695",
+          "close": 83.05,
+          "changePct": 2.68,
+          "turnoverRate": 6.84,
+          "turnover": 5.8,
+          "highTag": "创60日新高",
+          "concepts": [
+            "人形机器人",
+            "比亚迪概念",
+            "长安汽车概念",
+            "创投",
+            "工业互联网",
+            "汽车电子"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "鱼跃医疗",
+          "code": "002223",
+          "close": 30.94,
+          "changePct": 0.55,
+          "turnoverRate": 1.94,
+          "turnover": 5.64,
+          "highTag": "创60日新高",
+          "concepts": [
+            "眼科医疗",
+            "幽门螺杆菌概念",
+            "三胎概念",
+            "养老概念",
+            "医疗器械概念",
+            "消毒剂"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "宇通客车",
+          "code": "600066",
+          "close": 31.89,
+          "changePct": -0.96,
+          "turnoverRate": 0.75,
+          "turnover": 5.36,
+          "highTag": "创60日新高",
+          "concepts": [
+            "冷链物流",
+            "新能源汽车",
+            "燃料电池",
+            "无人驾驶",
+            "车联网(车路协同)",
+            "露营经济"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "益丰药房",
+          "code": "603939",
+          "close": 28.58,
+          "changePct": -0.69,
+          "turnoverRate": 1.48,
+          "turnover": 5.15,
+          "highTag": "创60日新高",
+          "concepts": [
+            "医药电商",
+            "家庭医生",
+            "智能物流"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "新产业",
+          "code": "300832",
+          "close": 60.85,
+          "changePct": -2.76,
+          "turnoverRate": 1.21,
+          "turnover": 5.1,
+          "highTag": "创60日新高",
+          "concepts": [
+            "流感",
+            "肝炎概念",
+            "猴痘概念",
+            "医疗器械概念",
+            "DeepSeek概念",
+            "智能医疗"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "济川药业",
+          "code": "600566",
+          "close": 33.79,
+          "changePct": 7.51,
+          "turnoverRate": 1.61,
+          "turnover": 4.94,
+          "highTag": "创60日新高",
+          "concepts": [
+            "医药电商",
+            "农业种植",
+            "流感",
+            "仿制药一致性评价",
+            "旅游概念",
+            "三胎概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "东阿阿胶",
+          "code": "000423",
+          "close": 54.4,
+          "changePct": 1.21,
+          "turnoverRate": 1.37,
+          "turnover": 4.77,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "预制菜",
+            "国企改革",
+            "央企国企改革",
+            "数字经济",
+            "旅游概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "华明装备",
+          "code": "002270",
+          "close": 21.03,
+          "changePct": 2.14,
+          "turnoverRate": 2.52,
+          "turnover": 4.73,
+          "highTag": "创60日新高",
+          "concepts": [
+            "绿色电力",
+            "特高压",
+            "核电",
+            "高端装备",
+            "机器人概念",
+            "工业母机"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "羚锐制药",
+          "code": "600285",
+          "close": 26.9,
+          "changePct": 2.67,
+          "turnoverRate": 3.08,
+          "turnover": 4.71,
+          "highTag": "创60日新高",
+          "concepts": [
+            "芬太尼",
+            "创新药"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "妙可蓝多",
+          "code": "600882",
+          "close": 22.52,
+          "changePct": -0.62,
+          "turnoverRate": 3.95,
+          "turnover": 4.58,
+          "highTag": "创60日新高",
+          "concepts": [
+            "乳业",
+            "三胎概念",
+            "AI智能体",
+            "数据要素"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "苏 泊 尔",
+          "code": "002032",
+          "close": 57.99,
+          "changePct": 3.42,
+          "turnoverRate": 1.0,
+          "turnover": 4.54,
+          "highTag": "创60日新高",
+          "concepts": [
+            "一带一路",
+            "家用电器"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "新疆火炬",
+          "code": "603080",
+          "close": 25.4,
+          "changePct": 5.0,
+          "turnoverRate": 12.04,
+          "turnover": 4.41,
+          "highTag": "创60日新高",
+          "concepts": [
+            "天然气",
+            "氢能源",
+            "西部大开发",
+            "新疆振兴"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "安井食品",
+          "code": "603345",
+          "close": 95.87,
+          "changePct": -0.93,
+          "turnoverRate": 1.52,
+          "turnover": 4.3,
+          "highTag": "创60日新高",
+          "concepts": [
+            "预制菜",
+            "福建自贸区",
+            "海峡两岸"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "重庆啤酒",
+          "code": "600132",
+          "close": 45.84,
+          "changePct": 1.96,
+          "turnoverRate": 1.87,
+          "turnover": 4.18,
+          "highTag": "创60日新高",
+          "concepts": [
+            "啤酒概念",
+            "西部大开发",
+            "粤港澳大湾区"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "绿联科技",
+          "code": "301606",
+          "close": 68.14,
+          "changePct": -0.87,
+          "turnoverRate": 3.5,
+          "turnover": 4.0,
+          "highTag": "创60日新高",
+          "concepts": [
+            "无线耳机",
+            "无线充电",
+            "消费电子概念",
+            "跨境电商",
+            "储能",
+            "华为概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "东航物流",
+          "code": "601156",
+          "close": 21.29,
+          "changePct": 3.35,
+          "turnoverRate": 1.91,
+          "turnover": 3.88,
+          "highTag": "创60日新高",
+          "concepts": [
+            "统一大市场",
+            "央企国企改革",
+            "冷链物流",
+            "国企改革",
+            "跨境电商",
+            "一带一路"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "锦江酒店",
+          "code": "600754",
+          "close": 23.39,
+          "changePct": -0.47,
+          "turnoverRate": 1.79,
+          "turnover": 3.83,
+          "highTag": "创60日新高",
+          "concepts": [
+            "上海国企改革",
+            "旅游概念",
+            "国企改革",
+            "人工智能"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "惠泰医疗",
+          "code": "688617",
+          "close": 303.52,
+          "changePct": -0.43,
+          "turnoverRate": 0.86,
+          "turnover": 3.72,
+          "highTag": "创60日新高",
+          "concepts": [
+            "医疗器械概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "康力源",
+          "code": "301287",
+          "close": 52.98,
+          "changePct": 20.0,
+          "turnoverRate": 41.9,
+          "turnover": 3.69,
+          "highTag": "创60日新高",
+          "concepts": [
+            "人工智能",
+            "物联网",
+            "跨境电商",
+            "体育产业",
+            "AIGC概念",
+            "养老概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "若羽臣",
+          "code": "003010",
+          "close": 34.57,
+          "changePct": 0.55,
+          "turnoverRate": 4.65,
+          "turnover": 3.65,
+          "highTag": "创60日新高",
+          "concepts": [
+            "三胎概念",
+            "宠物经济",
+            "跨境电商",
+            "拼多多概念",
+            "阿里巴巴概念",
+            "数字经济"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "地铁设计",
+          "code": "003013",
+          "close": 23.28,
+          "changePct": 6.79,
+          "turnoverRate": 3.85,
+          "turnover": 3.61,
+          "highTag": "创60日新高",
+          "concepts": [
+            "地下管网",
+            "PPP概念",
+            "装配式建筑",
+            "智慧城市",
+            "粤港澳大湾区",
+            "新型城镇化"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "恒勃股份",
+          "code": "301225",
+          "close": 80.55,
+          "changePct": 3.14,
+          "turnoverRate": 10.14,
+          "turnover": 3.58,
+          "highTag": "创60日新高",
+          "concepts": [
+            "汽车热管理",
+            "华为汽车",
+            "PEEK材料",
+            "新能源汽车",
+            "氢能源",
+            "比亚迪概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "悍高集团",
+          "code": "001221",
+          "close": 44.19,
+          "changePct": 3.1,
+          "turnoverRate": 10.72,
+          "turnover": 3.58,
+          "highTag": "创60日新高",
+          "concepts": [
+            "跨境电商",
+            "粤港澳大湾区"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "大参林",
+          "code": "603233",
+          "close": 23.59,
+          "changePct": 0.13,
+          "turnoverRate": 1.23,
+          "turnover": 3.44,
+          "highTag": "创60日新高",
+          "concepts": [
+            "医药电商",
+            "医疗器械概念",
+            "智能物流",
+            "DeepSeek概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "中炬高新",
+          "code": "600872",
+          "close": 20.92,
+          "changePct": 1.45,
+          "turnoverRate": 2.05,
+          "turnover": 3.33,
+          "highTag": "创60日新高",
+          "concepts": [
+            "预制菜",
+            "国企改革",
+            "稀土永磁",
+            "粤港澳大湾区"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "海信视像",
+          "code": "600060",
+          "close": 30.09,
+          "changePct": 1.04,
+          "turnoverRate": 0.83,
+          "turnover": 3.25,
+          "highTag": "创60日新高",
+          "concepts": [
+            "虚拟数字人",
+            "数字经济",
+            "家用电器",
+            "智能家居",
+            "人工智能",
+            "芯片概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "洽洽食品",
+          "code": "002557",
+          "close": 23.08,
+          "changePct": 0.48,
+          "turnoverRate": 2.75,
+          "turnover": 3.21,
+          "highTag": "创60日新高",
+          "concepts": [
+            "乳业",
+            "农业种植"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "上海机场",
+          "code": "600009",
+          "close": 25.3,
+          "changePct": 0.84,
+          "turnoverRate": 0.5,
+          "turnover": 3.15,
+          "highTag": "创60日新高",
+          "concepts": [
+            "免税店",
+            "上海自贸区",
+            "上海国企改革",
+            "国企改革"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "极米科技",
+          "code": "688696",
+          "close": 121.85,
+          "changePct": -0.94,
+          "turnoverRate": 3.58,
+          "turnover": 3.1,
+          "highTag": "创60日新高",
+          "concepts": [
+            "手机游戏",
+            "百度概念",
+            "跨境电商",
+            "消费电子概念",
+            "西部大开发",
+            "新能源汽车"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "爱玛科技",
+          "code": "603529",
+          "close": 23.94,
+          "changePct": 4.68,
+          "turnoverRate": 1.48,
+          "turnover": 3.01,
+          "highTag": "创60日新高",
+          "concepts": [
+            "共享单车",
+            "钠离子电池",
+            "两轮车",
+            "新能源汽车",
+            "换电概念",
+            "鸿蒙概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "萤石网络",
+          "code": "688475",
+          "close": 31.58,
+          "changePct": 5.48,
+          "turnoverRate": 1.2,
+          "turnover": 2.99,
+          "highTag": "创60日新高",
+          "concepts": [
+            "AI应用",
+            "AI智能体",
+            "DeepSeek概念",
+            "智能家居",
+            "国企改革",
+            "物联网"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "马应龙",
+          "code": "600993",
+          "close": 27.88,
+          "changePct": 2.12,
+          "turnoverRate": 2.48,
+          "turnover": 2.98,
+          "highTag": "创60日新高",
+          "concepts": [
+            "医药电商",
+            "仿制药一致性评价",
+            "民营医院",
+            "基因测序",
+            "眼科医疗",
+            "数字经济"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "辰奕智能",
+          "code": "301578",
+          "close": 37.77,
+          "changePct": 11.48,
+          "turnoverRate": 25.17,
+          "turnover": 2.8,
+          "highTag": "创60日新高",
+          "concepts": [
+            "智能家居",
+            "星闪概念",
+            "人脸识别",
+            "小米概念",
+            "华为概念",
+            "消费电子概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "浙江鼎力",
+          "code": "603338",
+          "close": 65.61,
+          "changePct": 1.53,
+          "turnoverRate": 0.78,
+          "turnover": 2.6,
+          "highTag": "创60日新高",
+          "concepts": [
+            "一带一路",
+            "机器人概念",
+            "军民融合",
+            "高端装备"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "立高食品",
+          "code": "300973",
+          "close": 25.51,
+          "changePct": 1.39,
+          "turnoverRate": 8.35,
+          "turnover": 2.57,
+          "highTag": "创60日新高",
+          "concepts": [
+            "乳业",
+            "冷链物流"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "安图生物",
+          "code": "603658",
+          "close": 40.69,
+          "changePct": 1.22,
+          "turnoverRate": 1.08,
+          "turnover": 2.52,
+          "highTag": "创60日新高",
+          "concepts": [
+            "流感",
+            "猴痘概念",
+            "幽门螺杆菌概念",
+            "医疗器械概念",
+            "基因测序",
+            "DeepSeek概念"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "晨光股份",
+          "code": "603899",
+          "close": 25.26,
+          "changePct": 1.2,
+          "turnoverRate": 1.08,
+          "turnover": 2.5,
+          "highTag": "创60日新高",
+          "concepts": [
+            "超级品牌",
+            "IP经济(谷子经济)",
+            "智能物流"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "豪迈科技",
+          "code": "002595",
+          "close": 46.36,
+          "changePct": 1.09,
+          "turnoverRate": 0.46,
+          "turnover": 2.5,
+          "highTag": "创60日新高",
+          "concepts": [
+            "风电",
+            "工业母机",
+            "海工装备"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "东瑞股份",
+          "code": "001201",
+          "close": 22.28,
+          "changePct": 10.02,
+          "turnoverRate": 5.19,
+          "turnover": 2.41,
+          "highTag": "创60日新高",
+          "concepts": [
+            "猪肉",
+            "绿色电力",
+            "粤港澳大湾区"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "华新建材",
+          "code": "600801",
+          "close": 27.12,
+          "changePct": 1.95,
+          "turnoverRate": 0.65,
+          "turnover": 2.37,
+          "highTag": "创60日新高",
+          "concepts": [
+            "水泥概念",
+            "雅下水电概念",
+            "一带一路"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "纽威股份",
+          "code": "603699",
+          "close": 45.06,
+          "changePct": 1.03,
+          "turnoverRate": 0.68,
+          "turnover": 2.36,
+          "highTag": "创60日新高",
+          "concepts": [
+            "风电",
+            "可控核聚变",
+            "页岩气",
+            "核电",
+            "氢能源",
+            "一带一路"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "巴比食品",
+          "code": "605338",
+          "close": 23.8,
+          "changePct": 0.0,
+          "turnoverRate": 3.89,
+          "turnover": 2.26,
+          "highTag": "创60日新高",
+          "concepts": [
+            "预制菜"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "华利集团",
+          "code": "300979",
+          "close": 40.02,
+          "changePct": -2.37,
+          "turnoverRate": 0.47,
+          "turnover": 2.22,
+          "highTag": "创60日新高",
+          "concepts": [
+            "三胎概念",
+            "绿色电力",
+            "体育产业"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "比音勒芬",
+          "code": "002832",
+          "close": 31.49,
+          "changePct": 0.74,
+          "turnoverRate": 1.73,
+          "turnover": 2.12,
+          "highTag": "创60日新高",
+          "concepts": [
+            "网红经济",
+            "体育产业"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "川恒股份",
+          "code": "002895",
+          "close": 33.38,
+          "changePct": 1.92,
+          "turnoverRate": 1.04,
+          "turnover": 2.07,
+          "highTag": "创60日新高",
+          "concepts": [
+            "化肥",
+            "磷化工",
+            "盐湖提锂",
+            "西部大开发",
+            "AI智能体"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "恩华药业",
+          "code": "002262",
+          "close": 23.99,
+          "changePct": 0.71,
+          "turnoverRate": 0.94,
+          "turnover": 2.01,
+          "highTag": "创60日新高",
+          "concepts": [
+            "芬太尼",
+            "医药电商",
+            "仿制药一致性评价",
+            "阿尔茨海默概念",
+            "猴痘概念",
+            "创新药"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "莱克电气",
+          "code": "603355",
+          "close": 37.71,
+          "changePct": -0.66,
+          "turnoverRate": 0.91,
+          "turnover": 1.96,
+          "highTag": "创60日新高",
+          "concepts": [
+            "家用电器",
+            "净水概念",
+            "机器人概念",
+            "新能源汽车"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "三棵树",
+          "code": "603737",
+          "close": 25.67,
+          "changePct": -0.5,
+          "turnoverRate": 0.84,
+          "turnover": 1.93,
+          "highTag": "创60日新高",
+          "concepts": [
+            "DeepSeek概念",
+            "海峡两岸",
+            "商业航天"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        },
+        {
+          "name": "国药股份",
+          "code": "600511",
+          "close": 29.51,
+          "changePct": 1.69,
+          "turnoverRate": 1.11,
+          "turnover": 1.8,
+          "highTag": "创60日新高",
+          "concepts": [
+            "芬太尼",
+            "医药电商",
+            "流感",
+            "冷链物流",
+            "国企改革",
+            "央企国企改革"
+          ],
+          "reason": "序号 概念名称 龙头股 概念解析 1"
+        }
+      ],
+      "capitalFlow": {
+        "mainNetInflow": 0.0,
+        "superLargeNet": 0.0,
+        "largeNet": 0.0,
+        "mediumNet": 0.0,
+        "smallNet": 0.0,
+        "marginBalance": 21969.6,
+        "marginNetBuy": -90.0,
+        "marginRatio": 2.4,
+        "topInflowConcepts": [],
+        "topOutflowConcepts": []
+      },
+      "themes": {
+        "primary": {
+          "name": "待人工确认",
+          "rating": "A+",
+          "stage": "资金领涨",
+          "changePct": 0.0,
+          "mainInflow": 0.0,
+          "leaders": [],
+          "logic": "由同花顺主力资金净流入排名第1核心概念自动生成，可点击右上角编辑补充深度逻辑。"
+        },
+        "secondary": {
+          "name": "待人工确认",
+          "rating": "A",
+          "stage": "资金活跃",
+          "changePct": 0.0,
+          "mainInflow": 0.0,
+          "leaders": [],
+          "logic": "由同花顺主力资金净流入排名第2核心概念自动生成，可点击右上角编辑补充。"
+        },
+        "sideThemes": [],
+        "notes": "已同步同花顺核心概念与收盘行情数据，请结合盘面补充明日操盘计划。"
       }
     }
   }
